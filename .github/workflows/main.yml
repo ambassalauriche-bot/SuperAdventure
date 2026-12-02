@@ -41,4 +41,3 @@ steps:
       name: SuperAdventure-APK
       path: source/**/build/outputs/apk/debug/*.apk
       if-no-files-found: error
-
